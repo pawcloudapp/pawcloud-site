@@ -108,6 +108,7 @@
   .about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(2rem,8vw,7rem)}
   .about h2{font-size:2rem}
   .about p{margin:0 0 1.25rem;max-width:36rem}
+  .about-photo{display:block;width:100%;max-width:420px;margin-top:2rem}
   footer{padding:2rem 0 3rem;font-size:.95rem;color:var(--muted)}
   footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between}
 
@@ -232,7 +233,10 @@
 
   <section class="about" id="about">
     <div class="wrap">
-      <h2>About Paw Cloud</h2>
+      <div>
+  <h2>About Paw Cloud</h2>
+  <img class="about-photo" src="about.jpg" alt="Dr.Dayne Ferrera, DVM">
+</div>About Paw Cloud</h2>
       <div>
         <p>Paw Cloud is a pet health-records app for iPhone and Android, coming soon. It keeps your pet’s history in one place so you have it when you need it, whether that’s a routine checkup or a visit to a new clinic.</p>
         <p>Paw Cloud was founded by Dr. Ferrera, an emergency veterinarian.
@@ -248,7 +252,7 @@ Unlike human medicine there is no centralized medical record system for pets. Pa
 <footer>
   <div class="wrap">
     <span>© 2026 Paw Cloud</span>
-    <span>[contact@yourdomain.com] · <a href="#">Privacy Policy</a></span>
+    <span>[admin@pawcloudapp.com] · <a href="#">Privacy Policy</a></span>
   </div>
 </footer>
 </body>
